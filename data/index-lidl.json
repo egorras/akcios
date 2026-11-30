@@ -1,14 +1,14 @@
 [
   {
+    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-49-het-2026/ar/0?lf=HHZ",
+    "valid_from": "2026-12-03T00:00:00",
+    "valid_to": "2026-12-09T00:00:00",
+    "last_updated": "2026-11-30T17:37:08.969974"
+  },
+  {
     "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-48-het-2026/ar/0?lf=HHZ",
     "valid_from": "2026-11-26T00:00:00",
     "valid_to": "2026-12-02T00:00:00",
-    "last_updated": "2026-11-29T14:40:06.729740"
-  },
-  {
-    "url": "https://www.lidl.hu/l/hu/ujsag/akcios-ujsag-47-het-2026/ar/0?lf=HHZ",
-    "valid_from": "2026-11-19T00:00:00",
-    "valid_to": "2026-11-25T00:00:00",
-    "last_updated": "2026-11-29T14:40:06.447149"
+    "last_updated": "2026-11-30T17:37:08.291681"
   }
 ]
